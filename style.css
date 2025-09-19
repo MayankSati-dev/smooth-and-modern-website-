@@ -1,0 +1,218 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "General Sans";
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#minicircle{
+    transition: all cubic-bezier(0.19,1,0.22,1)1s;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+    z-index: 99999;
+    position: absolute;
+}
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+}
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
+#main{
+    width:100%;
+    background-color: black;
+}
+#hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 40px;
+    color: white;
+}
+#nav a{
+   color: white;
+   text-decoration: none;
+   font-size: 18px;
+}
+#heading{
+    margin-top: 90px;
+}
+#heading h1{
+    margin-left:40px;
+    opacity: .6;
+    font-size: 7vw;
+    font-weight: 900;
+}
+#heading #des{
+    margin-left: 180px;
+}
+.boxtext{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    width: fit-content;
+}
+.boxtext h5{
+    text-align: right;
+    font-size: 15px
+}
+#chotiheading {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-top: 100px;
+    padding-right: 30px;
+}
+#chotiheading h5{
+    text-transform: uppercase;
+    text-align: right;
+    margin-top: .5vw;
+    font-size: 1vw;
+}
+#herofooter{
+    padding: 0 2vw;
+    width: 100%;
+    position:absolute;
+    bottom:3%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#herofooter a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+#herofooter #iconset{
+    display: flex;
+    gap: 5px;
+}
+#herofooter .circle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #888;
+}
+#second{
+    color: white;
+    padding-top: 200px;
+    width: 100%;
+    height: 134vh;
+    background-color: black;
+}
+.elem{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    border-top: 1px solid #888;
+    padding: 3.5vw 3vw;
+    padding-right: 0;
+}
+.elem h1{
+    font-size: 7.6vw;
+    opacity: .7;
+}
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+.elem img{
+    display: flex;
+    /* opacity: 0; */
+    height: 140%;
+    z-index: 999;
+    position: absolute;
+}
+#about{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 10vw 10vw;
+    padding-left: 30vw;
+}
+#image img{
+    width: 20vw;
+    height: 20vw;
+    border-radius: 50%;
+    background-size: cover;
+}
+#textabout{
+    width: 25rem;
+}
+#textabout h5{
+  text-transform: uppercase;
+  opacity: .6;
+  margin-bottom: 10px;
+}
+#textabout p{
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+#textabout a{
+    padding: 12px 22px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: 12px;
+}
+#subscribe{
+    color: white;
+    padding: 20px 30px;
+    background-color: black;
+    padding-bottom: 6vw;
+}
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .6;
+}
+#subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 10px;
+}
+#footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    color: #fff;
+    background-color: black;
+}
+#footerleft{
+    display: flex;
+    gap: 30px;
+}
+#footerright{
+    display: flex;
+    gap: 30px0   ;
+}
+#footer a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+}
